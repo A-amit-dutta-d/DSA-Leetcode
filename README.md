@@ -56,8 +56,6 @@ This repository documents my journey of strengthening problem-solving skills thr
 - [ ] 100+ Problems
 - [ ] 250+ Problems
 - [ ] 500+ Problems
-- [ ] Complete Striver's A2Z Sheet
-- [ ] Master Graphs & Dynamic Programming
 
 ---
 
